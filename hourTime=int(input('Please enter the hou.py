@@ -20,4 +20,3 @@ elif dayOfTheWeek =='Sunday':
     print("Sorry, it's closed on Sundays. Please come back tomorrow.")
 else:
     print("Invalid day of the week entered. Please enter a valid day (e.g., Monday, Tuesday, etc.).")
-    # Hola don pepito 
